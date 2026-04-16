@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Noctis</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 4rem;
+            color: #1a1a1a;
+            line-height: 1.6;
+            background: #ffffff;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.25rem;
+            border-bottom: 2px solid #e5e5e5;
+            padding-bottom: 0.5rem;
+        }
+        h2 {
+            font-size: 1.35rem;
+            margin-top: 2rem;
+            color: #222;
+        }
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 1.25rem;
+            color: #333;
+        }
+        .updated {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.6rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: #f5f5f5;
+            font-weight: 600;
+        }
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        ul { padding-left: 1.5rem; }
+        li { margin: 0.3rem 0; }
+        code {
+            background: #f3f3f3;
+            padding: 0.1rem 0.35rem;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        .contact-box {
+            background: #f9f9f9;
+            border-left: 4px solid #1a73e8;
+            padding: 0.9rem 1.1rem;
+            margin-top: 1rem;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy for Noctis</h1>
+<p class="updated"><strong>Effective date:</strong> April 16, 2026<br>
+<strong>Last updated:</strong> April 16, 2026</p>
+
+<p>This Privacy Policy explains how the <strong>Noctis</strong> mobile application (the "App", "we", "our", or "us") handles information in connection with your use of the App on Android devices. The App is a screen dimming utility that lets users reduce screen brightness below the system minimum through a semi-transparent overlay.</p>
+
+<p>By using Noctis you agree to the terms described in this Privacy Policy.</p>
+
+<h2>1. Summary</h2>
+<ul>
+    <li><strong>We do not collect, store, or transmit any personal data on our own servers.</strong></li>
+    <li>All app settings, profiles, and preferences are stored <strong>locally on your device only</strong>.</li>
+    <li>The App uses a limited number of third-party SDKs (advertising, in-app purchases) that may collect data in accordance with their own privacy policies, as described below.</li>
+    <li>The App does not knowingly collect data from children under 13.</li>
+</ul>
+
+<h2>2. Data Processed by the App</h2>
+
+<h3>2.1 Data stored locally on your device</h3>
+<p>The following information is stored exclusively on your device (via Android <code>SharedPreferences</code> and a local Room database) and is never transmitted to us:</p>
+<ul>
+    <li>App settings and preferences (dimming intensity, warmth, special modes, theme).</li>
+    <li>User-created profiles and schedules.</li>
+    <li>Per-app dimming configurations.</li>
+    <li>Onboarding completion state.</li>
+    <li>Last known location coordinates — only if you enable the sunrise/sunset schedule feature (see §2.2).</li>
+</ul>
+<p>This data remains on your device and is removed if you clear the App's data or uninstall the App.</p>
+
+<h3>2.2 Location data (optional)</h3>
+<p>If you enable the optional <strong>sunrise/sunset schedule</strong> feature, the App requests the <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code> permissions to compute local sunrise and sunset times.</p>
+<ul>
+    <li>Location data is obtained from Android's location services and processed <strong>entirely on-device</strong>.</li>
+    <li>Location data is <strong>never</strong> transmitted to us or to any third party.</li>
+    <li>The feature is optional: you can deny the permission, revoke it at any time from Android Settings, or simply not enable the sunrise/sunset schedule.</li>
+</ul>
+
+<h3>2.3 Foreground app detection (optional)</h3>
+<p>If you enable the <strong>per-app dimming</strong> feature, the App requests <code>PACKAGE_USAGE_STATS</code> access to detect which app is currently in the foreground so it can apply the profile you configured for that app.</p>
+<ul>
+    <li>Foreground-app data is read only in-memory and used only to apply the correct overlay settings.</li>
+    <li>It is <strong>never</strong> stored, logged, or transmitted.</li>
+    <li>The feature is optional: you can deny the permission or disable per-app dimming at any time.</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+
+<p>Noctis integrates the following third-party SDKs. These services are provided by independent companies and have their own privacy policies. We encourage you to review them.</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Service</th>
+            <th>Purpose</th>
+            <th>Data processed</th>
+            <th>Privacy policy</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Google AdMob</td>
+            <td>Display banner and interstitial advertisements in the free version of the App.</td>
+            <td>Advertising ID, IP address, device information, interaction with ads, approximate location (derived from IP).</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+            <td>Google Play Billing / RevenueCat</td>
+            <td>Process one-time purchases (Pro upgrade) and validate entitlements.</td>
+            <td>Purchase token, anonymous user identifier, transaction data, device and OS information.</td>
+            <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a> · <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play Terms</a></td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>3.1 Advertising and personalization</h3>
+<p>Google AdMob may use the Android Advertising ID and other identifiers to serve personalized ads. You can reset or disable your Advertising ID at any time from Android Settings → Privacy → Ads.</p>
+<p>In regions where applicable law (such as the EU GDPR) requires consent for personalized advertising, AdMob displays a consent dialog through Google's User Messaging Platform, and we honor your choice.</p>
+
+<h3>3.2 Removing ads</h3>
+<p>Upgrading to Noctis Pro via in-app purchase permanently removes advertising and therefore eliminates AdMob data processing in the App.</p>
+
+<h2>4. Permissions Used by the App</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Permission</th>
+            <th>Why it is used</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>Draw the dimming overlay on top of other apps.</td></tr>
+        <tr><td><code>WRITE_SETTINGS</code></td><td>Lower the hardware screen brightness to its minimum safe value.</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Keep the overlay active while you use other apps.</td></tr>
+        <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restore the overlay automatically after a device reboot, if you enabled this option.</td></tr>
+        <tr><td><code>PACKAGE_USAGE_STATS</code></td><td>Detect the foreground app to apply per-app dimming profiles (optional).</td></tr>
+        <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Trigger scheduled overlay changes at the exact time you configured.</td></tr>
+        <tr><td><code>VIBRATE</code></td><td>Provide haptic feedback for the shake gesture.</td></tr>
+        <tr><td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td><td>Calculate local sunrise/sunset times for the astronomical schedule (optional, processed on-device only).</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the foreground service notification required by Android 13+ while the overlay is active.</td></tr>
+        <tr><td>Accessibility Service</td><td>A minimal, non-intrusive service with <code>canRetrieveWindowContent="false"</code> that allows the overlay to cover system UI (status bar, notification shade, lock screen). <strong>It does not read screen content, capture input, or monitor your activity in any way.</strong></td></tr>
+    </tbody>
+</table>
+
+<h2>5. Data Sharing</h2>
+<p>We do not sell, rent, or trade any data. The only entities that may receive data in connection with your use of the App are the third-party services listed in §3, and only to the limited extent necessary to provide advertising and in-app purchase functionality.</p>
+
+<h2>6. Data Retention and Deletion</h2>
+<ul>
+    <li>Because Noctis stores data only on your device, you can delete all App data at any time by:
+        <ul>
+            <li>Clearing the App's data from Android Settings → Apps → Noctis → Storage → Clear Data, or</li>
+            <li>Uninstalling the App.</li>
+        </ul>
+    </li>
+    <li>Data processed by third-party services (AdMob, RevenueCat, Google Play) is retained according to their respective policies. You can manage or delete that data by contacting those services directly or through Android's privacy controls.</li>
+</ul>
+
+<h2>7. Your Rights (GDPR / CCPA)</h2>
+<p>Depending on your jurisdiction, you may have the right to:</p>
+<ul>
+    <li>Access the data that concerns you.</li>
+    <li>Request correction or deletion of your data.</li>
+    <li>Object to or restrict certain processing.</li>
+    <li>Withdraw consent for personalized advertising at any time from within the App or from Android Settings.</li>
+    <li>Lodge a complaint with your local data protection authority.</li>
+</ul>
+<p>Since we do not hold any personal data on our servers, requests concerning data stored by third-party services should be directed to those providers (see §3). For any other inquiry, you can contact us using the details in §11.</p>
+
+<h2>8. Children's Privacy</h2>
+<p>Noctis is not directed at children under 13 and does not knowingly collect personal information from children. If you believe a child has provided information through the App, please contact us and we will take appropriate steps.</p>
+
+<h2>9. Security</h2>
+<p>All App settings and profiles are stored in the App's private storage area, which is protected by the Android operating system and is not accessible by other apps. Communications with third-party services are transmitted over encrypted HTTPS connections.</p>
+
+<h2>10. Changes to This Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time. The "Last updated" date at the top of this page indicates the most recent revision. We encourage you to review this page periodically. Continued use of the App after changes are posted constitutes acceptance of the updated policy.</p>
+
+<h2>11. Contact</h2>
+<div class="contact-box">
+    <p>If you have questions or requests regarding this Privacy Policy or your data, you can contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:annunziatoco@gmail.com">annunziatoco@gmail.com</a></p>
+</div>
+
+</body>
+</html>
